@@ -11,7 +11,9 @@ export default function OTPScreen({setIsLoggedIn}) {
     
     const onVerify =() => {
         if(otp=== '123456'){
-            setIsLoggedIn(true)
+            setIsLoggedIn(true);
+
+            // storeTokens();  
         }else{
             alert('Invalid OTP');
         }
